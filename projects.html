@@ -4,168 +4,95 @@
     Released under the Simplified BSD License/FreeBSD (2-clause) License.
     https://github.com/mavroudisv/plain-academic
 -->
-
 <html lang="en">
 <head>
   <title>Flavio Pisciotta</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Flavio Pisciotta, PhD candidate in Linguistics at the University of Salerno.">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
-  <style> @media screen and (max-width: 768px) {
-    #sidebar { 
-   display: none;
-    }
-   }
-   @media screen and (max-width: 768px) {
-    #sidebarlinks { 
-   display: none;
-    }
-   }
-   @media screen and (min-width: 768px) {
-    #sidebarphone { 
-   display: none;
-    }
-   }
-   
-   body {
-            
-            background-color: white;
-            color: black;
-            
-        }
- 
-        .dark-mode {
-            background-color: #201f1f ;
-            color: rgb(246, 236, 236);
-        }
-
-        .light-mode {
-            background-color: white;
-            color: black;
-        }
-    button {
-            
-      background-color: #201f1f ;
-      color: rgb(246, 236, 236);
-                
-            } 
-          .light-btn-mode {
-            background-color: white;
-            color: black;
-        }
-        
-        .dark-link {
-        color: #58a6ff;
-          }
-          </style>
+  <link href="https://fonts.googleapis.com/css?family=Oswald:700" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-
 <!-- Navigation -->
-	<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
-	  <div class="container">
-		<div class="navbar-header">
-		  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-						<span class="sr-only">Toggle navigation</span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-					</button>
-		</div>
-
-		<!-- Collect the nav links, forms, and other content for toggling -->
-		<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-		  <ul class="nav navbar-nav">
-				  <li><a href="index.html">Home</a></li>
-				  <li><a href="projects.html">Projects</a></li>
-				  <li><a href="publications.html">Publications</a></li> 
-          <li><a href="conference_presentations.html">Conference presentations</a></li> 
-				  <li><a href="cv.html">CV</a></li> 
-		  </ul>
-		</div>
-	  </div>
-	</nav>
-  <!-- Contact Info on the Sidebar -->        
-  <div id= "sidebarphone" class="col-md-4">
-    
-    <div style="font-family: 'Oswald', sans-serif; font-size: 32px;"><b>Flavio Pisciotta</b></div>
-    <p><b>PhD candidate in Linguistics</b><br>
-    <a href= "mailto:fpisciotta@unisa.it">fpisciotta@unisa.it</a><br>
-    University of Salerno<br>
-    Fisciano (SA), Italy
-    </p>
-</div>
-  <!-- Page Content -->
-    <div class="container">
-
-        <div class="row">
-
-            <!-- Entries Column -->
-            <div class="col-md-8" style="height: 100vh;">
-                
-                <!-- Main Image -->
-                <img class="img-responsive" src="photo.gif" alt=""><br>
-                <button class="button" id="btn" onclick="darkMode()"  style = "float:right">Dark mode</button>
-                <script>
-                  function darkMode() {
-                      var element = document.body;
-                      element.classList.toggle("dark-mode");
-                      var but = document.getElementById("btn");
-                      but.classList.toggle("light-btn-mode");
-                      if (but.innerText === "Dark mode") {
-                        but.innerText = 'Light mode';
-                          } else {
-                          but.innerText = "Dark mode";
-                          }
-                      var lnk = document.getElementsByTagName("a");
-                      lnk.classList.toggle("dark-link");
-                  }
-              </script>
-                <div class="col-md-8" style="height: 100vh;">    
-                  <h2 id="publications">Projects</h2>
-                  
-                  <br>
-                  Coming soon!
-                  
-                </div>
-              <br>
-              <br>
-            </div> 
-
-            <!-- Contact Info on the Sidebar -->
-            <div id= "sidebar" class="col-md-4">
-              <img class="img-responsive" src="photo2.jpg" alt=""><br>
-              <div style="font-family: 'Oswald', sans-serif; font-size: 32px;"><b>Flavio Pisciotta</b></div>
-              <p><b>PhD candidate in Linguistics</b><br>
-              <a href= "mailto:fpisciotta@unisa.it">fpisciotta@unisa.it</a>
-              <p>Department of Humanities<br>
-              University of Salerno<br>
-              via Giovanni Paolo II 132, 84084<br>
-              Fisciano (SA), Italy
-              </p>
-          </div>
-          
-          
-          <!-- Links on the Sidebar -->
-          <div id= "sidebarlinks" class="col-md-4" style="margin-top:1%">
-            <dd><a href="https://www.dipsumdills.it/en/teacher/flavio-pisciotta/">Personal page</a></dd>
-            <dd><a href="https://github.com/fla-pi/">GitHub</a></dd>
-            <dd><a href="https://salerno.academia.edu/FlavioPisciotta">Academia</a></dd>
-            <dd><a href="https://www.researchgate.net/profile/Flavio-Pisciotta-2">ResearchGate</a></dd>
-          </div>
-
-
+<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
     </div>
-    <!-- /.container -->
-    <br>
-    <br>
-    <!-- Other people may like it too! -->
-    <a style="color:#b5bec9;font-size:0.8em; float:right;" href="https://github.com/mavroudisv/plain-academic">Plain Academic</a> 
-    
-</body>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="nav navbar-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="conference_presentations.html">Conference presentations</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
+<div class="container">
+  <div class="row">
+
+    <!-- Sidebar (on phones it moves to the top) -->
+    <div class="col-md-4 col-md-push-8 sidebar">
+      <img class="photo" src="photo2.jpg" alt="Flavio Pisciotta">
+      <div class="who">
+        <div class="name">Flavio Pisciotta</div>
+        <div class="role">PhD candidate in Linguistics</div>
+      </div>
+      <div class="addr">
+        <a href="mailto:fpisciotta@unisa.it">fpisciotta@unisa.it</a><br>
+        <span class="full">Department of Humanities<br></span>
+        University of Salerno<br>
+        <span class="full">via Giovanni Paolo II 132, 84084<br></span>
+        Fisciano (SA), Italy
+      </div>
+      <ul class="links">
+        <li><a href="https://www.dipsumdills.it/en/teacher/flavio-pisciotta/">Personal page</a></li>
+        <li><a href="https://github.com/fla-pi/">GitHub</a></li>
+        <li><a href="https://salerno.academia.edu/FlavioPisciotta">Academia</a></li>
+        <li><a href="https://www.researchgate.net/profile/Flavio-Pisciotta-2">ResearchGate</a></li>
+      </ul>
+    </div>
+
+    <!-- Main column -->
+    <div class="col-md-8 col-md-pull-4 main">
+      <div class="toolbar">
+        <button id="btn" onclick="darkMode()">Dark mode</button>
+      </div>
+<!-- CONTENT -->
+      <h2 class="page-title">Projects</h2>
+      <ul class="cv">
+        <li><span class="what">COSì – Catalogo Online dei Segnali discorsivi dell’Italiano</span>
+          <span class="when">May 2025 – ongoing</span>
+          <span class="desc">Carried out at the PAROLE Laboratory (Department of Humanities, University of Salerno). The project aims at creating the first online catalogue of discourse markers for the Italian language.</span></li>
+        <li><span class="what">Adopt a Construction – Towards an Italian Constructicon</span>
+          <span class="when">April 2022 – ongoing</span>
+          <span class="desc">Carried out at the Department of Modern Languages, Literatures and Cultures (LILEC), University of Bologna, under the direction of prof. Francesca Masini. The project aims at creating the first Italian Constructicon as an open, collaborative resource.</span></li>
+        <li><span class="what"><a href="https://dillodatabase.altervista.org/">DILLo</a> – Database Italiano del Lessico per Logopedisti</span>
+          <span class="when">June 2021 – ongoing</span>
+          <span class="desc">An online lexical resource supporting the diagnosis and therapy of language disorders.</span></li>
+      </ul>
+<!-- /CONTENT -->
+    </div>
+
+  </div>
+</div>
+
+<!-- Other people may like it too! -->
+<footer><a href="https://github.com/mavroudisv/plain-academic">Plain Academic</a></footer>
+
+<script src="site.js"></script>
+</body>
 </html>

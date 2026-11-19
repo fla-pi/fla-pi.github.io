@@ -4,192 +4,86 @@
     Released under the Simplified BSD License/FreeBSD (2-clause) License.
     https://github.com/mavroudisv/plain-academic
 -->
-
 <html lang="en">
 <head>
   <title>Flavio Pisciotta</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Flavio Pisciotta, PhD candidate in Linguistics at the University of Salerno.">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
-  <link href='https://fonts.googleapis.com/css?family=Oswald:700' rel='stylesheet' type='text/css'>
-  <style> @media screen and (max-width: 768px) {
-    #sidebar { 
-   display: none;
-    }
-   }
-   @media screen and (max-width: 768px) {
-    #sidebarlinks { 
-   display: none;
-    }
-   }
-   @media screen and (min-width: 768px) {
-    #sidebarphone { 
-   display: none;
-    }
-   }
-   body {
-            
-            background-color: white;
-            color: black;
-            
-        }
- 
-        .dark-mode {
-            background-color: #201f1f ;
-            color: rgb(246, 236, 236);
-        }
-
-        .light-mode {
-            background-color: white;
-            color: black;
-        }
-    button {
-            
-      background-color: #201f1f ;
-      color: rgb(246, 236, 236);
-                
-            } 
-          .light-btn-mode {
-            background-color: white;
-            color: black;
-        }
-        
-        .dark-link {
-        color: #58a6ff;
-          }
-   
-   </style>
+  <link href="https://fonts.googleapis.com/css?family=Oswald:700" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-
 <!-- Navigation -->
-	<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
-	  <div class="container">
-		<div class="navbar-header">
-		  <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-						<span class="sr-only">Toggle navigation</span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-						<span class="icon-bar"></span>
-					</button>
-		</div>
-
-		<!-- Collect the nav links, forms, and other content for toggling -->
-		<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-		  <ul class="nav navbar-nav">
-				  <li><a href="index.html">Home</a></li>
-				  <li><a href="projects.html">Projects</a></li>
-				  <li><a href="publications.html">Publications</a></li> 
-          <li><a href="conference_presentations.html">Conference presentations</a></li> 
-				  <li><a href="cv.html">CV</a></li> 
-		  </ul>
-		</div>
-	  </div>
-	</nav>
-  <!-- Contact Info on the Sidebar -->        
-  <div id= "sidebarphone" class="col-md-4">
-    
-    <div style="font-family: 'Oswald', sans-serif; font-size: 32px;"><b>Flavio Pisciotta</b></div>
-    <p><b>PhD candidate in Linguistics</b><br>
-    <a href= "mailto:fpisciotta@unisa.it">fpisciotta@unisa.it</a><br>
-    University of Salerno<br>
-    Fisciano (SA), Italy
-    </p>
-</div>
-  <!-- Page Content -->
-    <div class="container">
-
-        <div class="row">
-
-            <!-- Entries Column -->
-            <div class="col-md-8" style="height: 100vh;">
-                <!-- Main Image -->
-                <img class="img-responsive" src="photo.gif" alt=""><br>
-                <button class="button" id="btn" onclick="darkMode()"  style = "float:right">Dark mode</button>
-                <script>
-                  function darkMode() {
-                      var element = document.body;
-                      element.classList.toggle("dark-mode");
-                      var but = document.getElementById("btn");
-                      but.classList.toggle("light-btn-mode");
-                      if (but.innerText === "Dark mode") {
-                        but.innerText = 'Light mode';
-                          } else {
-                          but.innerText = "Dark mode";
-                          }
-                      var lnk = document.getElementsByTagName("a");
-                      lnk.classList.toggle("dark-link");
-                  }
-                </script>
-                <div class="col-md-15" style="height: 100vh;">  
-                <h2 id="publications">Publications</h2>
-                  <br>
-                  <strong>Journal articles</strong><br/>
-                  <br>
-                  <ul style = "list-style-type:none; padding:0">
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F. accepted. How can one be "half headless"? The interaction of scalar features and constructional semantics in Italian approximating [Half + Adj] constructions. <i>Lingue e Linguaggio</i> </li>
-                  <p font-size='3px'>  </p>
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F. 2026. Beyond competition: dynamics of constructional interaction between HALFNESS evaluative constructions in Italian. <i>Folia Linguistica</i>. DOI: <a href= "https://doi.org/10.1515/flin-2025-0116" target="_blank">10.1515/flin-2025-0116</a> <img src= "open_access.png"></img> (<a href= "papers/Pisciotta_2026.pdf" target="_blank">PDF</a>)</li>
-                  <p font-size='3px'>  </p>
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F. 2025. Construction Grammar meets Graph Theory: A network analysis of the relational behavior of Italian psych-predicates. <i>Constructions</i> 17. DOI: <a href= "https://doi.org/10.24338/cons-737" target="_blank">10.24338/cons-737</a> <img src= "open_access.png"></img> (<a href= "papers/Pisciotta_2025b.pdf" target="_blank">PDF</a>)</li>
-                  <p font-size='3px'>  </p>
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F. 2024. When constructional choice is a matter of context: <i>sembrare</i>-constructions across a continuum of text genres. <i>CogniTextes</i> 25. DOI: <a href= "https://doi.org/10.4000/12rcy" target="_blank">10.4000/12rcy</a> <img src= "open_access.png"></img> (<a href= "papers/Pisciotta_2024.pdf" target="_blank">PDF</a>)</li>
-                  <p font-size='3px'>  </p>
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Beccaria, F., Cristiano, A., Pisciotta, F., Usardi, N., Borgogni, E., Galletti, F., Corsi, G., Gregori, L. & Gagliardi, G. 2025. DILLo: an Italian lexical database for Speech-Language Pathologists. <i>Language Resources and Evaluation</i> 59. 391–411. DOI: <a href= "https://doi.org/10.1007/s10579-024-09722-2" target="_blank">10.1007/s10579-024-09722-2</a> <img src= "open_access.png"></img> (<a href= "papers/Beccaria_et_al_2024.pdf" target="_blank">PDF</a>) </li>
-                  <p font-size='3px'>  </p>
-                  </ul>
-                  <br>
-                  <strong>Book chapters</strong><br/>
-                  <br>
-                  <ul style = "list-style-type:none; padding:0">
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F. 2025. Ai confini tra evidenzialità e miratività: usi d’apparenza dei verbi sintagmatici di movimento con <i>fuori</i>. In Massimo Cerruti, Cristina Onesti, Riccardo Regis & Davide Ricca (eds.),<i>Continuo e discreto nelle scienze del linguaggio. Atti del LVI Congresso internazionale della Società di Linguistica Italiana, 14-16 settembre 2023, Torino</i>, 355-382. Milano: Officinaventuno. DOI: <a href= "https://doi.org/10.17469/O2108SLI000016" target="_blank">10.17469/O2108SLI000016</a> <img src= "open_access.png"></img> (<a href= "papers/Pisciotta_2025a.pdf" target="_blank">PDF</a>)</li> 
-                  <p font-size='3px'>  </p>
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F. & Masini, F. 2025. A paradigm of psych-predicates: unraveling the constructional competition between light verbs constructions and derived verbs in Italian. In Anna Riccio & Jens Fleischhauer (eds.), <i>Light verbs: synchronic and diachronic studies</i>, 123-176. Berlin/Boston: Düsseldorf University Press. DOI: <a href= "https://doi.org/10.1515/9783111388878-006" target="_blank">10.1515/9783111388878-006</a> <img src= "open_access.png"></img> (<a href= "papers/Pisciotta_Masini_2025.pdf" target="_blank">PDF</a>)</li> 
-                  <p font-size='3px'>  </p>  
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F. 2023. The alternation between “raising” and impersonal constructions with <i>sembrare</i>: a usage-based approach. In Cristiana Cervini & Gloria Gagliardi (eds.), <i>CLUB Working Papers in Linguistics. Volume 7</i>, 95–122. Bologna: CLUB – Circolo Linguistico dell'Università di Bologna. DOI: <a href= "https://doi.org/10.6092/unibo/amsacta/7465" target="_blank">10.6092/unibo/amsacta/7465</a> <img src= "open_access.png"></img> (<a href= "papers/Pisciotta_2023.pdf" target="_blank">PDF</a>) </li> 
-                  <p font-size='3px'>  </p>
-                  </ul>
-                  <br>
-                  <strong>Conference proceedings</strong><br/>
-                  <br>
-                  <ul style = "list-style-type:none; padding:0"> 
-                  <li class="paper" words="add, your, keywords, here" style = "padding-left: 30px; text-indent: -30px">Pisciotta, F., Pannitto, L., Busso, L., Bernasconi, B & Masini, F. 2025. Constraining constructions with WordNet: pros and cons for the semantic annotation of fillers in the Italian Constructicon. In Chiara Zanchi, Luca Brigada Villa, Erica Biagetti, Alexandre Rademaker, Francis Bond & German Rigau (eds.), <i>Proceedings of the 13th Global Wordnet Conference</i>, 77–84, Pavia, Italy. Global Wordnet Association. DOI: <a href= "https://doi.org/10.18653/v1/2025.gwc-1.9" target="_blank">10.18653/v1/2025.gwc-1.9</a> <img src= "open_access.png"></img> (<a href= "papers/Pisciotta_etal_2025.pdf" target="_blank">PDF</a>)</li>  
-                  <p font-size='3px'>  </p>  
-                  </ul>
-                </div>
-              <br>
-              <br>  
-            </div> 
-
-            <!-- Contact Info on the Sidebar -->
-            <div id= "sidebar" class="col-md-4">
-              <img class="img-responsive" src="photo2.jpg" alt=""><br>
-              <div style="font-family: 'Oswald', sans-serif; font-size: 32px;"><b>Flavio Pisciotta</b></div>
-              <p><b>PhD candidate in Linguistics</b><br>
-              <a href= "mailto:fpisciotta@unisa.it">fpisciotta@unisa.it</a>
-              <p>Department of Humanities<br>
-              University of Salerno<br>
-              via Giovanni Paolo II 132, 84084<br>
-              Fisciano (SA), Italy
-              </p>
-          </div>
-          
-          
-          <!-- Links on the Sidebar -->
-          <div id= "sidebarlinks" class="col-md-4" style="margin-top:1%">
-            <dd><a href="https://www.dipsumdills.it/en/teacher/flavio-pisciotta/">Personal page</a></dd>
-            <dd><a href="https://github.com/fla-pi/">GitHub</a></dd>
-            <dd><a href="https://salerno.academia.edu/FlavioPisciotta">Academia</a></dd>
-            <dd><a href="https://www.researchgate.net/profile/Flavio-Pisciotta-2">ResearchGate</a></dd>
-          </div>
-
-
+<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
     </div>
-  
-    
-</body>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="nav navbar-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="conference_presentations.html">Conference presentations</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
+<div class="container">
+  <div class="row">
+
+    <!-- Sidebar (on phones it moves to the top) -->
+    <div class="col-md-4 col-md-push-8 sidebar">
+      <img class="photo" src="photo2.jpg" alt="Flavio Pisciotta">
+      <div class="who">
+        <div class="name">Flavio Pisciotta</div>
+        <div class="role">PhD candidate in Linguistics</div>
+      </div>
+      <div class="addr">
+        <a href="mailto:fpisciotta@unisa.it">fpisciotta@unisa.it</a><br>
+        <span class="full">Department of Humanities<br></span>
+        University of Salerno<br>
+        <span class="full">via Giovanni Paolo II 132, 84084<br></span>
+        Fisciano (SA), Italy
+      </div>
+      <ul class="links">
+        <li><a href="https://www.dipsumdills.it/en/teacher/flavio-pisciotta/">Personal page</a></li>
+        <li><a href="https://github.com/fla-pi/">GitHub</a></li>
+        <li><a href="https://salerno.academia.edu/FlavioPisciotta">Academia</a></li>
+        <li><a href="https://www.researchgate.net/profile/Flavio-Pisciotta-2">ResearchGate</a></li>
+      </ul>
+    </div>
+
+    <!-- Main column -->
+    <div class="col-md-8 col-md-pull-4 main">
+      <div class="toolbar">
+        <button id="btn" onclick="darkMode()">Dark mode</button>
+      </div>
+<!-- CONTENT -->
+      <h2 class="page-title">Publications</h2>
+      <div id="publist"></div>
+<!-- /CONTENT -->
+    </div>
+
+  </div>
+</div>
+
+<!-- Other people may like it too! -->
+<footer><a href="https://github.com/mavroudisv/plain-academic">Plain Academic</a></footer>
+
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
 </html>
