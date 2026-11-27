@@ -9,12 +9,21 @@
   <title>Flavio Pisciotta</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="description" content="Flavio Pisciotta, PhD candidate in Linguistics at the University of Salerno.">
   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/css/bootstrap.min.css">
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.6/js/bootstrap.min.js"></script>
   <link href="https://fonts.googleapis.com/css?family=Oswald:700" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* home: testo senza a capo con trattino, playlist affiancate */
+    .about { hyphens:manual; -webkit-hyphens:manual; }
+    .about .hello { font-family:'Oswald', sans-serif; font-weight:700; font-size:26px; margin-bottom:6px; }
+    .playlists { display:flex; flex-wrap:wrap; gap:16px; margin-top:10px; }
+    .playlists .video { flex:1 1 300px; position:relative; aspect-ratio:16/9; background:#000; }
+    .playlists .video iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+  </style>
 </head>
 <body>
 
@@ -73,9 +82,16 @@
       </div>
 <!-- CONTENT -->
       <div class="about">
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing <a href="#">elit</a>, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-        <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-        <p>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+        <p class="hello">Hi!</p>
+        <p>I’m Flavio, a PhD student at the University of Salerno, Italy.</p>
+        <p>I work on linguistic theory and methodology. My framework is Construction Grammar, and my PhD thesis (to be defended in December 2026) deals with a central topic in CxG: horizontal links and relational knowledge in the constructicon (<a href="#"><!-- LINK ALLA TESI -->check it out!</a>).</p>
+        <p>I’m interested in phenomena at different levels of linguistic structure. I started out working on syntax, but lately I’ve been focusing more on morphology, especially the boundary between complex words and multiword expressions, and on discourse markers. These interests often lead me to phenomena at the interface between semantics and pragmatics.</p>
+        <p>I’m particularly fond of quantitative, statistical and computational methods, and of studies that try to capture tendencies in the data through original methodologies, in dialogue with theoretical models.</p>
+        <p>Beyond research, I enjoy many other things, mostly listening to music and watching films. Since 2020 I’ve been keeping playlists where I note down songs I liked, so I don’t forget them. Here they are:</p>
+      </div>
+      <div class="playlists">
+        <div class="video"><iframe src="https://www.youtube.com/embed/videoseries?list=PLS3t77BzfKkKLXID3on3WXx6RLfBVAXSM" title="YouTube playlist 1" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="video"><iframe src="https://www.youtube.com/embed/videoseries?list=PLS3t77BzfKkJcELR-AyEIUshKG7mnRVMH" title="YouTube playlist 2" loading="lazy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
       </div>
 <!-- /CONTENT -->
     </div>
