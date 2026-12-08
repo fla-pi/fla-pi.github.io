@@ -18,7 +18,7 @@ const PUBLICATIONS = {
     { authors: "Troncone, L. & Pisciotta, F.", year: "2026",
       title: "Intensificazione verbale con -<i>issimo</i>? Uno studio sull’italiano digitato.",
       venue: "<i>Testi e linguaggi</i> 20. 209–231",
-      doi: "10.57571/122480", oa: true, pdf:"papers/Troncone_Pisciotta_2026.pdf" },
+      doi: "10.57571/122480", oa: true, pdf:"papers/Troncone_Pisciotta_2026b.pdf" },
 
     { authors: "Pisciotta, F.", year: "2026",
       title: "How can one be “half headless”? The interaction of scalar features and constructional semantics in Italian approximating [Half + Adj] constructions.",
@@ -81,14 +81,11 @@ const PUBLICATIONS = {
   ],
 
   "Conference proceedings": [
-    { authors: "Pisciotta, F., Troncone, L., Alfano, I., Buoniconto, A., Di Paola, G., Pisegna, G., Sammarco, C., Sansò, A. & Voghera, M.", year: "accepted",
-      title: "Segnali discorsivi e tipi di testo: uno studio <i>corpus-based</i> a partire da COSÌ.",
-      venue: "In <i>L’interazione comunicativa: relazioni, pratiche, prospettive. Atti del XXVI Congresso Internazionale AItLA</i>. Milano: Officinaventuno." },
 
     { authors: "Troncone, L. & Pisciotta, F.", year: "2026",
       title: "Superlative events: intensifying verbs in Italian through the elative suffix -<i>issimo</i>.",
-      venue: "In <i>Proceedings of the 14th Mediterranean Morphology Meeting</i>.",
-      note: "Non peer-reviewed" },
+      venue: "In Marco Angster, Jenny Audrong, Nikos Koutskukos & Frane Malenica (eds.), <i>Lexicon, lexemes, lexicalizarion. MMM14 Online Proceedings</i>, 39-56. Patras: University of Patras",
+      note: "Non peer-reviewed", oa: true, pdf: "papers/Troncone_Pisciotta_2026a.pdf" },
 
     { authors: "Pisciotta, F., Pannitto, L., Busso, L., Bernasconi, B. & Masini, F.", year: "2025",
       title: "Constraining constructions with WordNet: pros and cons for the semantic annotation of fillers in the Italian Constructicon.",
