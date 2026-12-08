@@ -15,9 +15,10 @@
 const PUBLICATIONS = {
 
   "Journal articles": [
-    { authors: "Troncone, L. & Pisciotta, F.", year: "in press",
+    { authors: "Troncone, L. & Pisciotta, F.", year: "2026",
       title: "Intensificazione verbale con -<i>issimo</i>? Uno studio sull’italiano digitato.",
-      venue: "<i>Testi e linguaggi</i> 20. 209–231." },
+      venue: "<i>Testi e linguaggi</i> 20. 209–231",
+      doi: "10.57571/122480", oa: true, pdf:"papers/Troncone_Pisciotta_2026.pdf" },
 
     { authors: "Pisciotta, F.", year: "2026",
       title: "How can one be “half headless”? The interaction of scalar features and constructional semantics in Italian approximating [Half + Adj] constructions.",
@@ -46,9 +47,18 @@ const PUBLICATIONS = {
   ],
 
   "Book chapters": [
+    { authors: "Troncone, L. & Pisciotta, F.", year: "in press",
+      title: "Percorsi di grammaticalizzazione e pragmaticalizzazione: <i>mi sa</i> in microdiacronia.",
+      venue: "In <i>Grammaticalizzazione. Atti del LVIII Congresso internazionale di studi della Società di Linguistica Italiana, L’Aquila, 11–13 settembre 2025</i>. Milano: Officinaventuno." },
+
+    { authors: "Pisciotta, F., Troncone, L., Alfano, I., Buoniconto, A., Di Paola, G., Pisegna, G., Sammarco, C., Sansò, A. & Voghera, M.", year: "accepted",
+      title: "Segnali discorsivi e tipi di testo: uno studio <i>corpus-based</i> a partire da COSÌ.",
+      venue: "In <i>L’interazione comunicativa: relazioni, pratiche, prospettive. Atti del XXVI Congresso Internazionale AItLA</i>. Milano: Officinaventuno." },
+
     { authors: "Iacobini, C. & Pisciotta, F.", year: "accepted",
       title: "Strategie di verbalizzazione a confronto: un’analisi <i>corpus-based</i> su sinonimia e sostituibilità tra verbi sintetici e analitici nell’italiano contemporaneo.",
-      venue: "" },
+      venue: "In <i>Atti del Convegno PRIN 2020 “Nuove proposte e nuove sfide per la semplificazione e l’accessibilità”</i>. Pacini Editore." },
+
 
     { authors: "Masini, F. & Pisciotta, F.", year: "accepted",
       title: "Famil(iarit)y matters: towards a productivity profiling of evaluative constructions in Italian.",
